@@ -1,0 +1,6 @@
+studentId,name,age,email,courseCode
+S001,Ayesha Khan,20,ayesha@example.com,SE301
+S002,,21,bilal@example.com,SE301
+S003,Chen Wei,abc,chen@example.com,SE305
+S004,Dina Park,19,dina@example,SE301
+S005,Omar Ali,22,omar@example.com,SE305

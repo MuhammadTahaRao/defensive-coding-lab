@@ -1,0 +1,5 @@
+Import summary for enrollments.csv
+Total records : 5
+Imported      : 2
+Rejected      : 3
+Rejected lines: 3 (name), 4 (age), 5 (email)
